@@ -1,4 +1,4 @@
-Welcome to the BFBC2Toolkit wiki!
+Welcome to the BFBC2Toolkit wiki! (WIP)
 
 * [General Introduction](https://github.com/HeicoDev/BFBC2Toolkit/wiki/General-Introduction)
 * [Add Game Profile](https://github.com/HeicoDev/BFBC2Toolkit/wiki/Add-Game-Profile)
