@@ -58,7 +58,7 @@ Here you can find a list of all Frostbite 1 file formats and what we know about 
 
 * **.watermesh** - As the name suggests already, it's the mesh of the water and is responsible for collision, physics and stuff - Can be ported from console to PC with BFBC2 File Porter
 
-* **.visualwater** - This file is responsible for the rendering of the water - Can be ported from console to PC with BFBC2 File Porter
+* **.visualwater** - This file is responsible for the rendering of the water - Can be ported from console to PC with BFBC2 File Porter - requires manual editing of assigned materials to make it fully work
 
 * **.terrain** - Just an empty file(?)
 
