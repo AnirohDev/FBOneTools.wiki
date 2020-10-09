@@ -1,6 +1,6 @@
 ## Overview
 
-![Overview](https://drive.google.com/uc?export=view&amp;id=181tIjmbCf-ByUB2sSbvfWpUkwIRTgA2L)
+![Overview](https://i.imgur.com/CBxqVqm.jpg)
 
 * Tabs/Sections - Here you can switch between the different sections of BFBC2 Mod Loader.
 * Mod, Map & Server List - Here you can see the installed mods or available maps & servers and interact with them.
