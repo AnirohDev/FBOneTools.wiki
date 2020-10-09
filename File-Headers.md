@@ -1,14 +1,13 @@
-![](https://cdn.discordapp.com/attachments/678347469611859980/712448008490582127/TerrainHeader.png)
+![](https://cdn.discordapp.com/attachments/764132532740292619/764132726885842954/TerrainHeader.png)
 
-![](https://cdn.discordapp.com/attachments/678347469611859980/712448028111536189/VisualterrainHeader.png)
+![](https://cdn.discordapp.com/attachments/764132532740292619/764132711732084736/VisualterrainHeader.png)
 
-![](https://cdn.discordapp.com/attachments/678347469611859980/712448048697180210/TerrainmaterialmapHeader.png)
+![](https://cdn.discordapp.com/attachments/764132532740292619/764132733457793034/TerrainmaterialmapHeader.png)
 
-![](https://cdn.discordapp.com/attachments/678347469611859980/712448065813872669/VisualwaterHeader.png)
+![](https://cdn.discordapp.com/attachments/764132532740292619/764132714701258752/VisualwaterHeader.png)
 
-![](https://cdn.discordapp.com/attachments/678347469611859980/712448082364858479/WatermeshHeader.png)
+![](https://cdn.discordapp.com/attachments/764132532740292619/764132724213809192/WatermeshHeader.png)
 
-![](https://cdn.discordapp.com/attachments/678347469611859980/717132262340034693/TextureHeader.png)
+![](https://cdn.discordapp.com/attachments/764132532740292619/764132732149956618/TextureHeader.png)
 **Calculate Mipmaps - C# Code Snippet:** <https://git.io/Jfi4K>
-
 
