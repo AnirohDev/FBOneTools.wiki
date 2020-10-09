@@ -15,6 +15,7 @@
 
 For a video tutorial [click here](https://www.youtube.com/watch?v=vhEEyyLs8Kw).
 
+* Install BFBC2 Mod Loader
 * Install single mod
 * Install mods for a server
 * Install single maps
