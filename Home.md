@@ -4,6 +4,10 @@ Welcome to the FBOneTools wiki & documentation!
 
 ### BFBC2 Mod Loader
 * [General Introduction](https://github.com/HeicoDev/FBOneTools/wiki/General-Introduction-to-BFBC2-Mod-Loader)
+* [Install BFBC2 Mod Loader](https://github.com/HeicoDev/FBOneTools/wiki/Install-BFBC2-Mod-Loader)
+* [Install single mod](https://github.com/HeicoDev/FBOneTools/wiki/Install-single-mod)
+* [Install mods for a server](https://github.com/HeicoDev/FBOneTools/wiki/Install-mods-for-a-server)
+* [Install single map](https://github.com/HeicoDev/FBOneTools/wiki/Install-single-map)
 
 ### BFBC2 Toolkit
 * [General Introduction](https://github.com/HeicoDev/FBOneTools/wiki/General-Introduction-to-BFBC2-Toolkit)
