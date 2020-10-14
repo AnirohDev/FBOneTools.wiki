@@ -1,3 +1,5 @@
+For a video tutorial [click here](https://www.youtube.com/watch?v=vhEEyyLs8Kw).
+
 **Note:** Installing single maps is only useful for server owners and people that use a local server like [MASE](https://sourceforge.net/projects/battlefieldbadcompany2mase/).
 
 1. In the "Map Browser" tab select a map and click "Install Map"
