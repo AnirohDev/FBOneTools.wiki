@@ -1,3 +1,5 @@
+For a video tutorial [click here](https://www.youtube.com/watch?v=vhEEyyLs8Kw).
+
 ### Client
 
 1. Copy all files and folders to your BFBC2 root folder. (where BFBC2Game.exe is located)
