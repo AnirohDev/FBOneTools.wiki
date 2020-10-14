@@ -16,7 +16,7 @@
 For a video tutorial [click here](https://www.youtube.com/watch?v=vhEEyyLs8Kw).
 
 * [Install BFBC2 Mod Loader](https://github.com/HeicoDev/FBOneTools/wiki/Install-BFBC2-Mod-Loader)
-* [Install single mod](https://github.com/HeicoDev/FBOneTools/wiki/Install-single-mod)
+* [Install a single mod](https://github.com/HeicoDev/FBOneTools/wiki/Install-single-mod)
 * [Install mods for a server](https://github.com/HeicoDev/FBOneTools/wiki/Install-mods-for-a-server)
-* [Install single map](https://github.com/HeicoDev/FBOneTools/wiki/Install-single-map)
+* [Install a single map](https://github.com/HeicoDev/FBOneTools/wiki/Install-single-map)
 * [Set up server with custom maps](https://github.com/HeicoDev/FBOneTools/wiki/Set-up-server-with-custom-maps)
