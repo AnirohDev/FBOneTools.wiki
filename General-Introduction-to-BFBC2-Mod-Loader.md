@@ -9,7 +9,7 @@
 * **Properties** - Here you can see additional info about the selected mod, map or server.
 * **Image Preview** - Displays a thumbnail or preview image of the selected mod or map. When selecting a server, it will show a preview image of the currently running map.
 * **Buttons to manage selected mod** - Here you can change the load order or delete the selected mod. Do not forget to "Apply" or "Reset" the changes after you have (de)activated a mod or changed the load order.
-* **Start Game Button** - This is just a QOL feature, it will close the tool and start the game. It is not required to use this button make the mods work. You can also close the tool and start the game as usual. **Note:** This function does not work with the Steam version, see issue [#4](https://github.com/HeicoDev/FBOneTools/issues/4).
+* **Start Game Button** - This is just a QOL feature, it will close the tool and start the game. It is not required to use this button to make the mods work. You can also close the tool and start the game as usual. **Note:** This function does not work with the Steam version, see issue [#4](https://github.com/HeicoDev/FBOneTools/issues/4).
 
 ## Get Started
 
