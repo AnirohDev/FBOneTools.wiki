@@ -38,7 +38,7 @@ Here you can find a list of all Frostbite 1 file formats and what we know about 
 
 * **.wave** - Clearly audio files - No additional info available
 
-* **.nonres** - Some custom mp3 version of EA - Can be converted to standard mp3 with EALayer3: <https://bitbucket.org/Zenchreal/ealayer3/src/default/>
+* **.nonres** - Some custom mp3 version of EA - Can be converted to standard mp3 with EALayer3: <https://bitbucket.org/Zenchreal/ealayer3/src/master/>
 
 * **.res** - Could be the audio files of the X360 version of BFBC2 - Follow this guide to export the files: <https://bit.ly/2tXeMR4>
 ‍
